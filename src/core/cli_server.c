@@ -63,6 +63,16 @@
 
 #ifdef ENABLE_MQTT
 #include <mosquitto.h>
+// Fallback definitions if not found in mosquitto.h
+#ifndef LIBMOSQUITTO_MAJOR
+#define LIBMOSQUITTO_MAJOR 2
+#endif
+#ifndef LIBMOSQUITTO_MINOR
+#define LIBMOSQUITTO_MINOR 0
+#endif
+#ifndef LIBMOSQUITTO_REVISION
+#define LIBMOSQUITTO_REVISION 15
+#endif
 #endif
 
 #include "common_defs.h"

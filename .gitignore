@@ -1,25 +1,121 @@
-# autoconf artifacts
-Makefile
-Makefile.in
-*/aclocal.m4
-autom4te.cache/*
-compile
-config.guess
-config.sub
-config.log
-config.status
-libtool
-obuspa
-configure
-depcomp
-include/config.h.in~
-install-sh
-ltmain.sh
-m4/
-missing
-ylwrap
-*.Po
+# Build artifacts and generated files
 *.o
+*.lo
+*.la
+*.so
+*.so.*
+*.a
+*.dylib
+*.dll
+*.exe
+obuspa
+obuspa.exe
+
+# Autotools generated files
+/aclocal.m4
+/autom4te.cache/
+/compile
+/config.guess
+/config.h
+/config.h.in
+/config.h.in~
+/config.log
+/config.status
+/config.sub
+/configure
+/depcomp
+/install-sh
+/libtool
+/ltmain.sh
+/missing
+/stamp-h1
+/Makefile
+/Makefile.in
+/m4/
+/ylwrap
+*.Po
 *.m4
 .dirstamp
+
+# Build directories
+build/
+build-*/
+.libs/
+.deps/
+target_libs/
+riscv_*/
+openssl_backup/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
+\#*#
 *.swp
+*.swo
+*.bak
+*.orig
+
+# Archives and packages
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*.rar
+*.7z
+obuspa_*.tar.gz
+obuspa_source.tar.gz
+obuspa_objects.tar.gz
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.cproject
+.settings/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+*.out
+*.err
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+usp.db
+
+# Configuration files with sensitive data
+*_private.txt
+*_secret.txt
+*_password.txt
+
+# Test output
+test_results/
+coverage/
+*.gcov
+*.gcda
+*.gcno
+
+# Generated configuration files
+obuspa_conf
+obuspa_init
+obuspa_makefile
+
+# Local development files
+local_*
+dev_*
+test_*_local.*

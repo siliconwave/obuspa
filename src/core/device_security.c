@@ -2841,13 +2841,12 @@ exit:
     char *sig_alg;
 
     // Determine algorithm
-    #if OPENSSL_VERSION_NUMBER < 0x10100000L  // SSL version 1.1.0
-        alg = OBJ_obj2nid(cert->sig_alg->algorithm);
-    #else
-        const X509_ALGOR *algor;
-        algor = X509_get0_tbs_sigalg(cert);
-        alg = OBJ_obj2nid(algor->algorithm);
-    #endif
+    // Use newer OpenSSL API for all versions in our stub
+    const X509_ALGOR *algor;
+    const ASN1_OBJECT *aobj;
+    algor = X509_get0_tbs_sigalg(cert);
+    X509_ALGOR_get0(&aobj, NULL, NULL, algor);
+    alg = OBJ_obj2nid(aobj);
 
     sig_alg = (char *) OBJ_nid2ln(alg);
     if (sig_alg == NULL)

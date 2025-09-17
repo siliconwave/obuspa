@@ -48,6 +48,10 @@
 #include <limits.h>     // for INT_MAX
 #include <string.h>
 #include "vendor_defs.h"
+
+#ifndef REMOVE_DEVICE_SECURITY
+#include <openssl/opensslv.h>  // for OPENSSL_VERSION_TEXT
+#endif
 #include "usp_err.h"
 #include "usp_log.h"
 #include "usp_mem.h"
